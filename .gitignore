@@ -1,0 +1,42 @@
+# Unreal Engine generated & local folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+LocalBuilds/
+
+# IDE & project files
+.vs/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Compiled binaries & build artifacts
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.exp
+*.ilk
+*.app
+*.ipa
+*.apk
+
+# Developer-only Unreal content
+Content/Developers/
+
+# OS & editor temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

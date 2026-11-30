@@ -1,0 +1,26 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Unreal Engine text / config files
+*.uproject text eol=lf
+*.uplugin text eol=lf
+*.ini text
+*.md text
+*.json text
+*.csv text
+
+# Unreal Engine binary assets
+*.uasset binary
+*.umap binary
+
+# Media & font binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
